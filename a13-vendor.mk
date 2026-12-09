@@ -257,7 +257,6 @@ PRODUCT_PACKAGES += \
     libOpenCL_stock \
     libOpenCv.camera.samsung \
     libSEF.quram \
-    libalsautils_sec \
     libbeautyshot.arcsoft \
     libbt-vendor_stock \
     libc2filterplugin \
@@ -270,12 +269,9 @@ PRODUCT_PACKAGES += \
     libexynoscamera_plugin_utils \
     libexynoscamera_tdnr_plugin \
     libexynosscaler_sec \
-    libexynosutils_sec \
-    libexynosv4l2_sec \
     libface_landmark_lite.arcsoft \
     libfloatingfeature \
     libgf_in_system_lib \
-    libgpudataproducer \
     libheifcapture \
     libhwjpeg_sec \
     libimagecodec_native.quram \
@@ -305,7 +301,6 @@ PRODUCT_PACKAGES += \
     libtinyalsa_sec \
     libuniapi \
     libuniplugin \
-    libuuid_vendor \
     libvideobeauty.arcsoft \
     libvideobeauty_interface \
     libwrappergps \
@@ -324,7 +319,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.bluetooth.audio-V2-ndk \
     vendor.samsung.hardware.bluetooth.audio-impl \
     vendor.samsung.hardware.thermal@1.0 \
-    android.hardware.soundtrigger@2.0-impl \
     audio.primary.s5e3830 \
     fingerprint.default \
     libSamsungPostProcessConvertor \
