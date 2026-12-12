@@ -321,7 +321,7 @@ PRODUCT_PACKAGES += \
     gps \
     gpsd \
     macloader \
-    rild \
+    rild_a13 \
     secaudiohalaidl \
     vendor.samsung.hardware.camera.provider-service_64 \
     vendor.samsung.hardware.security.widevine.keyprov-service \
