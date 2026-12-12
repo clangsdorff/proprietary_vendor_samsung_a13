@@ -39,7 +39,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13/proprietary/vendor/etc/init/vendor.samsung.hardware.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.camera.provider-service_64.rc \
     vendor/samsung/a13/proprietary/vendor/etc/init/vendor.samsung.hardware.security.fkeymaster-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.fkeymaster-service.rc \
     vendor/samsung/a13/proprietary/vendor/etc/init/vendor.samsung.hardware.security.widevine.keyprov-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.widevine.keyprov-service.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/vendor.samsung.rild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.rild.rc \
+    vendor/samsung/a13/proprietary/vendor/etc/init/vendor.samsung.rilchip.slsi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.rilchip.slsi.rc \
     vendor/samsung/a13/proprietary/vendor/etc/init/wifi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wifi.rc \
     vendor/samsung/a13/proprietary/vendor/etc/init/wifi_slsi_850.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wifi_slsi_850.rc \
     vendor/samsung/a13/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
@@ -263,8 +263,8 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss@2.1-impl_stock \
     camera.unihal.default \
     libsecaudiohal_aidl \
-    libVendorSemDataProps \
-    libVendorSemTelephonyProps \
+    libSemDataProps \
+    libSemTelephonyProps \
     lib_samsung_profiler \
     libdlrmsc \
     libdualcam_refocus_image \
@@ -284,7 +284,7 @@ PRODUCT_PACKAGES += \
     libsamsungcamerahwl_impl \
     libscaler_hw.unifunc \
     libscaler_sw.unifunc \
-    libsec-ril \
+    libsec-ril-impl \
     libsec2lsi_conversion \
     libskeymint10device \
     libskeymint_cli \
@@ -312,10 +312,11 @@ PRODUCT_PACKAGES += \
     com.samsung.android.camera.unihal.signed \
     secaudiohalaidl_manifest.xml \
     vendor.samsung.hardware.camera.provider-service.xml \
-    vendor.samsung.hardware.radio_manifest_2_202404.xml \
+    vendor.samsung.hardware.radio.exclude.slsi.xml \
+    vendor.samsung.hardware.radio_manifest_2_33.xml \
     vendor.samsung.hardware.security.fkeymaster-service.xml \
     vendor.samsung.hardware.security.widevine.keyprov-service.xml \
-    vendor.samsung.hardware.sehradio_manifest_2_202404.xml \
+    vendor.samsung.hardware.sehradio_manifest_2_33.xml \
     android.hardware.security.keymint-service.samsung \
     gps \
     gpsd \
